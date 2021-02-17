@@ -43,7 +43,7 @@ $ python3 . ../
 ✨ Jobs Done!: found 9 files. parsed 6 comments. docs saved in `./docs`
 ```
 
-[Take a peek](https://github.com/NinjasCL/domepunk/wiki/emoji.wren)
+[Take a peek](https://github.com/NinjasCL/domepunk/wiki/misc.emoji.wren)
 at a _WrenDoc_-generated documentation for the `emoji.wren` class.
 
 ### Config
