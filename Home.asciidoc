@@ -1,0 +1,31 @@
+# Welcome to DomePunk
+
+++++
+  <h1 align="center">🐦 Dome Punk🐓</h1>
+  <p align="center">
+    <img src="https://user-images.githubusercontent.com/292738/94819996-54788000-03d6-11eb-81e3-0d87fd7e9741.png" alt="Rooster Icon by Freepik https://www.flaticon.com/authors/freepik" style="width:30%;height:auto;">
+  </p>
+++++
+
+
+Utility libs for usage with https://github.com/avivbeeri/dome[Dome Game Engine]. Inspired by https://github.com/useflashpunk/FlashPunk[Flash Punk], https://github.com/HaxePunk/HaxePunk[Haxe Punk] and others.
+
+https://ninjas.cl[image:https://img.shields.io/badge/Ninjas-CL-green.svg?style=flat-square[Ninjas.cl]] https://www.mozilla.org/en-US/MPL/2.0/[image:https://img.shields.io/github/license/ninjascl/domepunk.svg?style=flat-square[MPL v2]] https://github.com/NinjasCL/domepunk/actions?query=workflow%3A%22Execute+Tests+Suite%22[image:https://img.shields.io/github/workflow/status/ninjascl/domepunk/Execute%20Tests%20Suite?label=tests&style=flat-square[Tests]]
+
+## 👩‍💻 Project explanation
+
+_Wren_ is a niche but nice programming language. Unfortunately, it lacks many features and libraries that other ecosystems have by default. _Dome Engine_ is a wonderful game engine with a minimalist approach. This project was inspired by game libraries such as https://github.com/useflashpunk/FlashPunk[Flash Punk] and https://github.com/HaxePunk/HaxePunk[Haxe Punk]. Its main purpose is to bring quality of life libraries and tools that could benefit both _Dome Game_ projects and vanilla _Wren_ ones.
+
+
+## 🤩 Credits
+
+++++
+<p>Rooster Icon made by <a href="https://www.flaticon.com/authors/freepik" title="Freepik">Freepik</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a></p>
+
+<p>
+  Made with <i class="fa fa-heart">&#9829;</i> by
+  <a href="https://ninjas.cl">
+    Ninjas.cl
+  </a>.
+</p>
+++++
