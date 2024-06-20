@@ -10,6 +10,8 @@
 
 [**Resolutions**](https://github.com/NinjasCL/domepunk/wiki/graphics.res.wren)
 
+[**Ogmo**](https://github.com/NinjasCL/domepunk/wiki/utils.ogmo.wren)
+
 ### Utils
 
 [**Emoji**](https://github.com/NinjasCL/domepunk/wiki/misc.emoji.wren)
