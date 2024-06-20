@@ -18,6 +18,8 @@
 
 [**Clock**](https://github.com/NinjasCL/domepunk/wiki/utils.clock.wren)
 
+[**String**](https://github.com/NinjasCL/domepunk/wiki/utils.string.wren)
+
 ### Science
 
 [**Calculation**](https://github.com/NinjasCL/domepunk/wiki/science.calculation.wren)
