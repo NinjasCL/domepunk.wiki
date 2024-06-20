@@ -32,6 +32,8 @@
 
 [**Number**](https://github.com/NinjasCL/domepunk/wiki/utils.number.wren)
 
+[**Random**](https://github.com/NinjasCL/domepunk/wiki/science.random.wren)
+
 ### Tools
 
 [**WrenDoc**](https://github.com/NinjasCL/domepunk/wiki/tools.wrendoc)
