@@ -31,3 +31,5 @@
 [**Unit Tests**](https://github.com/NinjasCL/domepunk/wiki/test.unit.wren)
 
 [**Logger**](https://github.com/NinjasCL/domepunk/wiki/utils.logging.wren)
+
+[**Clock**](https://github.com/NinjasCL/domepunk/wiki/utils.clock.wren)
