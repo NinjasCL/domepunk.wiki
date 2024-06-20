@@ -10,9 +10,13 @@
 
 [**Resolutions**](https://github.com/NinjasCL/domepunk/wiki/graphics.res.wren)
 
-### Misc
+### Utils
 
 [**Emoji**](https://github.com/NinjasCL/domepunk/wiki/misc.emoji.wren)
+
+[**Logger**](https://github.com/NinjasCL/domepunk/wiki/utils.logging.wren)
+
+[**Clock**](https://github.com/NinjasCL/domepunk/wiki/utils.clock.wren)
 
 ### Science
 
@@ -24,12 +28,10 @@
 
 [**Statistics**](https://github.com/NinjasCL/domepunk/wiki/science.statistics.wren)
 
+[**Number**](https://github.com/NinjasCL/domepunk/wiki/utils.number.wren)
+
 ### Tools
 
 [**WrenDoc**](https://github.com/NinjasCL/domepunk/wiki/tools.wrendoc)
 
 [**Unit Tests**](https://github.com/NinjasCL/domepunk/wiki/test.unit.wren)
-
-[**Logger**](https://github.com/NinjasCL/domepunk/wiki/utils.logging.wren)
-
-[**Clock**](https://github.com/NinjasCL/domepunk/wiki/utils.clock.wren)
