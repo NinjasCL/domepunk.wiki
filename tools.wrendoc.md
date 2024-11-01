@@ -9,6 +9,8 @@ it makes all the difference for human collaborators.
 
 _WrenDoc_ takes inspiration from _Swift-flavored Markdown_ and [_Jazzy_](https://github.com/realm/jazzy) to extract documentation markup from special comments inside _Wren_ source-code. Creating _Markdown_ files.
 
+The script just generates markdown files. If you want to create _HTML_ we recommend using [mdBook](https://rust-lang.github.io/mdBook/)
+
 ---
 
 Since the early '00s,
@@ -368,7 +370,6 @@ as well as `MARK:` comments in _Wren_ code going forward.
 - [NSHipster Swift Documentation](https://nshipster.com/swift-documentation/)
 - [Swift header documentation in Xcode 7](https://ericasadun.com/2015/06/14/swift-header-documentation-in-xcode-7/)
 - [Markup Formatting Reference](https://developer.apple.com/library/archive/documentation/Xcode/Reference/xcode_markup_formatting_ref/)
-
-```
-
-```
+- [Swift Docc](https://www.swift.org/documentation/docc/formatting-your-documentation-content)
+- [Swift Documentation Comments](https://github.com/swiftlang/swift/blob/main/docs/DocumentationComments.md)
+- [Mdbook](https://rust-lang.github.io/mdBook/)
